@@ -1,0 +1,50 @@
+body{
+    background-image: url(pizza2.jpg);
+}
+
+.card{
+    margin: 200px;
+    height: 600px;
+    width: 500px;
+    display: block;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h1{
+    text-align: center;
+    margin: 60px;
+   padding-top: 30px;
+}
+
+.botoes{
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    }
+
+.btn-confirmar, .btn-limpar{
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+
+}
+.btn-confirmar:hover,
+.btn-limpar:hover  {
+    background-color: #0056b3;
+}
+
+p{
+    font-weight: bold;
+    margin-top: auto;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+color: brown;
+ }
+ 

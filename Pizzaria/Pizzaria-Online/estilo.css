@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body{
+  width: 100%;
+    background-image: url(imagens/pizza2.jpg);
+}
+
+.menu {
+  width: 100%;
+  height: 24rem;
+  margin-top: 0 auto;
+    background-color: rgb(192, 18, 18);
+    
+    
+    
+}
+nav ul{
+    user-select: none;
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    justify-content: center;
+}
+nav ul li {
+    margin-top: 1.4rem;
+    margin-right: 6rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    padding: 1.2rem;
+    display:flex;
+    color: rgb(0, 0, 0);
+}
+
+nav ul li a:hover{
+    font-size: 20px;
+    color: bisque;
+    transition: font-size 0.5s ease;
+}
+
+.logo{
+  display: flex;
+  height: 22rem;
+  align-items: center;
+  padding-top: 0;
+  }
+
+.icon {
+  margin-top: 6rem;
+ font-size: 6rem;
+ 
+}
+title{
+    font-size: 8rem;
+    color: blue;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 11rem;
+  max-width: 1200px;
+  margin: 8rem auto;
+}
+
+
+
+  .card {
+    width: 100%;
+    max-width: 720px;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    background: #ffffff;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: transform 0.3s;
+
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .card img {
+    width: 95%;
+    height: auto;
+    display: flex;
+  }
+
+
+  .card-content {
+    padding: 15px;
+  }
+  
+  h2{
+    justify-content: center;
+    display: flex;
+    padding: 0.8rem;
+  }
+
+  .card-content h2 {
+    font-size: 1.25rem;
+    margin: 0 0 10px;
+  }
+  
+  .card-content p {
+    font-size: 1rem;
+    color: #444;
+  }
+
+  .img-catupiry {
+    width: 100%;
+    object-fit: cover;
+  }
+  
+
+  .btn {
+    justify-content: center;
+    display: flex;
+    background-color: #007bff;
+    color: white;
+    border-radius: 0.3rem;
+    text-decoration: none;
+  }
+  
+  .btn:hover {
+    background-color: #0056b3;
+  }
+
+  .btn-comprar,
+  .btn-carrinho {
+    background-color: #28a745;
+    color: white;
+    padding: 0.2rem 6rem;
+    border: none;
+    border-radius: 0.8rem;
+    cursor: pointer;
+ text-align: center;
+ margin: 0.3rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn-comprar:hover {
+    background-color: #218838;
+  }
+  
+  .btn-carrinho {
+    background-color: #007bff;
+  }
+  
+  .btn-carrinho:hover {
+    background-color: #0056b3;
+  }
+  
+  p{
+    margin: 2rem;
+  }
+  
+  
+  .footer{
+    width: 100%;
+    height: 17rem;
+background-color:rgb(192, 18, 18);
+  }
+
+  .footer-contact{
+    width: 100%;
+ height: 7rem;
+ background-color:#771010;
+ color: white;
+ padding: 0.8rem;
+
+}
+
+  .footer-copy {
+  padding: 0.6rem;
+  }
+
+  .nome-produto {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #2c3e50; 
+    margin-right: 8px;
+  }
+  
